@@ -35,6 +35,9 @@ Diese Notebooks vergleichen die Interpretationsansätze von SHAP und LIME für d
   * **LIME**: Erstellt ein lokales Ersatzmodell um eine spezifische Textpassage, um den Einfluss von Wörtern schnell zu approximieren.
 * **Datenexport**: Extrahiert die jeweils wichtigsten Wörter ("Top Words") pro Erklärungsmethode und speichert die Ergebnisse zur statistischen Evaluierung als CSV ab.
 
+
+> 💡 **Hinweis zur Entwicklung:** Die in diesem Projekt enthaltenen Skripte, Notebooks und Pipelines wurden mithilfe der KI-Assistenten **Gemini** und **GitHub Copilot** erstellt und optimiert.
+
 ---
 
 ## 🛠️ Installation & Anforderungen
@@ -43,5 +46,3 @@ Die Pipelines sind für die Ausführung in **Google Colab** oder lokalen Jupyter
 
 ```bash
 pip install -q transformers datasets shap lime torch evaluate scikit-learn pandas requests
-
-> 💡 **Hinweis zur Entwicklung:** Die in diesem Projekt enthaltenen Skripte, Notebooks und Pipelines wurden mithilfe der KI-Assistenten **Gemini** und **GitHub Copilot** erstellt und optimiert.
